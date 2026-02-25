@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treinamento JS</title>
+</head>
+<body>
+    <main>
+        <h1>Treinamento JS</h1>
+        <label for="numero">
+            Digite 10 Números
+        </label>
+
+        <input type="number" name="numero" id="numero">
+        <button id="btn-add">➕</button>
+        <small id="txt-contar">
+            Restam 10 números 
+        </small>
+
+        <label for="inseridos">
+            Números Inseridos
+        </label>
+
+        <select name="inseridos" id="inseridos">
+            <option value="" id="opt1">Insira um Número</option>
+        </select>
+
+        <button id="btn-apaga">🗑️</button>
+
+        <ul>
+            <li>Primeiro numero inserido: <span id="primeiro"></span></li>
+            <li>Último numero inserido: <span id="ultimo"></span></li>
+            <li>Soma de todos os números: <span id="soma"></span></li>
+            <li>Maior numero inserido: <span id="maior"></span></li>
+            <li>Menor numero inserido: <span id="menor"></span></li>
+        </ul>
+        <div id="box-btn">
+            <button id="btn-finalizar" class="btn-class">Finalizar</button>
+            <button id="btn-reiniciar" class="btn-class">Reiniciar</button>
+
+        </div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
